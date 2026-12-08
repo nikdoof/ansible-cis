@@ -2,6 +2,7 @@
 cis_hide_proc: false
 
 cis_cron_service_name: crond
+cis_ssh_service_name: sshd
 cis_auditd_package: auditd
 
 cis_aide_options: "--config {{ cis_aide_config_file }}"

@@ -1,5 +1,6 @@
 ---
 cis_cron_service_name: cron
+cis_ssh_service_name: ssh
 
 cis_aide_new_file: /var/lib/aide/aide.db.new
 cis_aide_current_file: /var/lib/aide/aide.db
